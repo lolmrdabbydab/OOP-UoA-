@@ -7,7 +7,7 @@ int count(int numList[], int listLength){
     // -= Main =-
     for (int i = 0; i < listLength; i++){
         if (numList[i] % 2 == 0) {
-            evenCount += 1;
+            evenCount++;
         }
     }
     
