@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/thaitim2007/Documents/Code/C++/UoA/OOP-UoA-",
+      "program": "/Users/thaitim2007/Documents/Code/C++/UoA/OOP-UoA-/build/Debug/outDebug"
+    }
+  ]
+}
