@@ -1,12 +1,15 @@
 #include <iostream>
 
+// Extern function
 extern int array_sum(int[], int);
 
 int main(){
     // -= Variable -=
     int array[5] = {1, 2, 3, 4, 5};
+    int arrayLength = sizeof(array)/sizeof(int);
 
     // -= Main =-
-    std::cout << array_sum(array, 5) << "\n";
+    // Display results
+    std::cout << array_sum(array, arrayLength) << "\n";
     return 0;
 }
