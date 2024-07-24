@@ -11,5 +11,7 @@ int main(){
     // -= Main =-
     // Display results
     std::cout << array_sum(array, arrayLength) << "\n";
+    
+    // Exit main
     return 0;
 }

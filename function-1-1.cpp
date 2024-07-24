@@ -16,5 +16,7 @@ int array_sum(int array[], int arrayLength){
     for (int i = 0; i < arrayLength; i++){
         sum += array[i];
     }
+
+    // Return "sum" variable
     return sum;
 }

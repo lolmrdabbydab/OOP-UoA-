@@ -16,5 +16,6 @@ double array_mean(int array[], int arrayLength){
         sum += array[i];
     }
     
+    // Return average
     return sum/arrayLength;
 }
