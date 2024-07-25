@@ -16,14 +16,24 @@ bool is_fanarray(int array[], int arrayLength){
     if (arrayLength % 2 == 0){
         // Set loopLength for even "arrayLength"
         loopLength = arrayLength/2;
+
+        
     } else {
         // Set loopLength for odd "arrayLength"
-        loopLength = (arrayLength-1)/2;
+        loopLength = (arrayLength - 1)/2;
+
+        // // Loop through "array"" "loopLength + 1" times
+        for (int i = 0; i < loopLength + 1; i++){
+            // If "array" is not ascending, return false
+            if (i >= 1 && array[i - 1] > array[i]){
+                return false;
+            }
+        }
     }
 
     // Loop through "array"" "loopLength" times
     for (int i = 0; i < loopLength; i++){
-        // If the ith number is not the same as its fan number and array is not ascending
+        // If the ith number is not the same as its fan number and array is not ascending (for even array)
         if ((array[i] != array[arrayLength-i-1]) || (i >= 1 && array[i - 1] > array[i])){
             // return false
             return false;
