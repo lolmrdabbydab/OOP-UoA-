@@ -2,7 +2,7 @@
 
 int main(){
     // -= Variable =-
-    int num = 0;
+    int num = 1;
     int binary = 0;
     int position = 0;
 
