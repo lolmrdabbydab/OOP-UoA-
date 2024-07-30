@@ -1,0 +1,34 @@
+-= Q1 =-
+- Add 11 (Base 2) to 111011101011 (Base 2) and transform result to Base 10 -
+    000000000011
+  + 111011101011
+    ------------
+    111011101110 = 3822
+
+- Add 111011101011 (Base 2) to 111011101011 (Base 2) and transform your result to Base 10 -
+    111011101011
+  + 111011101011
+    ------------
+   1110111010110 = 7638
+
+-= Q2 =-
+- Subtract 11 (Base 2) to 111011101011 (Base 2) and transform result to Base 10 -
+    111011101011
+  - 000000000011
+    ------------
+    111011101000 = 3816
+
+- Subtract 1110101 (Base 2) from the number 111011101011 (Base 2) and transform your result back to decimal. -
+    111011101011
+  - 000001110101
+    ------------
+     = 
+
+
+-= Q3 =-
+
+-= Q4 =-
+
+
+-= Q5 =-
+
