@@ -1,3 +1,8 @@
+.PHONY: create-%
+
+create-%:
+	@touch main-$*.cpp function-$*.cpp
+
 1-1: main-1-1.cpp function-1-1.cpp
 	clang++ main-1-1.cpp function-1-1.cpp -o a
 	@./a
