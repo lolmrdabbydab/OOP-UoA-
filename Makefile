@@ -29,7 +29,7 @@ create-%:
 	@rm a
 
 2-1: main-2-1.cpp function-2-1.cpp
-	clang++ main-2-1.cpp function-2-1.cpp -o a
+	clang++ -std=c++11 main-2-1.cpp function-2-1.cpp -o a
 	@./a
 	@rm a
 
