@@ -12,10 +12,8 @@ int main(){
     char* wordPtr = &word;
 
     // -= Main =-
-    cout << "num: " << num << endl;
-    cout << "word: " << word << endl;
-    cout << "numPtr: " << numPtr << endl;
-    cout << "wordPtr: " << &wordPtr << endl;
+    cout << "numPtr: " << *numPtr << endl;
+    cout << "wordPtr: " << wordPtr << endl;
     
     return 0;
 }
