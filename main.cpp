@@ -29,8 +29,8 @@ int main(){
         // It represents the length of the array and is necessary to determine the amount of loop necessary to go through the array
 
     // -= Q4 =-
-    double numList[] = {1, 2, 3 , 4, 6, 5};
-    int length = sizeof(numList)/sizeof(double);
+    // double numList[] = {1, 2, 3 , 4, 6, 5};
+    // int length = sizeof(numList)/sizeof(double);
 
     cout << "Max: " << arrayMax(numList, length) << endl;
 
@@ -51,14 +51,14 @@ int main(){
         // As unused memory are occupied by them it's faster to fill up the heap memory and lead to program crash/memory overflow.
 
     // -= Q7 =-
-    int length = 10;
+    int size = 10;
     double M = 5;
-    double* numList;
+    double* numList2;
 
-    numList = dynamicArray(length, M);
-    printArray(numList, length);
+    numList2 = dynamicArray(size, M);
+    printArray(numList2, size);
 
-    delete[] numList;
+    delete[] numList2;
 
     /* Can you explain what happens when you initialize the array elements with the value M in the dynamicArray function? */
         // When the array is declared, it's allocated enough memory in the heap to store "length" elements. Then a for loop is run to access every element of the array and set it to value M;
@@ -69,13 +69,13 @@ int main(){
     // -= Q8 =-
     // int length = 10;
     // double num = 2;
-    // double* numList;
+    // double* numList3;
 
     // numList = dynamicArray(length, num);
-    // printArray(numList, length);
-    // cout << "Max: " << arrayMax(numList, length) << endl;
+    // printArray(numList3, length);
+    // cout << "Max: " << arrayMax(numList3, length) << endl;
 
-    // delete[] numList;
+    // delete[] numList3;
 
     /* What is the sequence of events when you call dynamicArray, printArray, and arrayMax in this part? */
         // dynamicArray creates and return an array of size "length" filled with "num" - printArray prints the array - arrayMax find and return the max value of the array which is then printed and numList is deallocated.
