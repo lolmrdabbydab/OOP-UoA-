@@ -12,6 +12,8 @@ int main(){
     changeValue(numPtr);
     cout << "num (after change): " << num << endl;
 
+    delete numPtr;
+
     /* Can you explain how passing a pointer to a function can be used to modify the original variable value? */
         // Passing the pointer (stores variable num's address) into the function means, we can access the variable through its address inside the function and any modification made in the function will affect the actual variable
     /* What would happen if we passed the double directly to the function rather than a pointer? */
