@@ -13,18 +13,15 @@ int main(){
     // -= Variable =-
     
     Student s1;
-    Student s2;
     Student* s1Pointer = &s1;
 
     // -= Main =-
     
-    s1.name = "Thai"
-    s1.ID = 1919965
-    s1.grade = 100
-    
-    s2.name = "Tommy"
-    s2.ID = "191274"
-    s2.grade = "90"
+    s1Pointer->name = "Thai";
+    s1Pointer->ID = 1919965;
+    s1Pointer->grade = 100;
+
+    cout << "Name: " << s1.name << " | ID: " << s1.ID << " | Grade: " << s1.grade << endl;
 
 
     return 0;
