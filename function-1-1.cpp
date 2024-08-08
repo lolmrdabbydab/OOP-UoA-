@@ -6,7 +6,7 @@ double arrayMin(double* array, int length){
         return 0;
     }
 
-    int min = array[0];
+    double min = array[0];
     
     for (int i = 1; i < length; i++){
         if (array[i] < min){
