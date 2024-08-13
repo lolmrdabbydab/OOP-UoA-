@@ -11,6 +11,7 @@ int main(){
 
     // -= Main =-
     cout << secondSmallestSum(numList, length) << endl;
+    delete[] numList;
     
     return 0;
 }
