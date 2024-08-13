@@ -1,6 +1,18 @@
 #include <iostream>
 using namespace std;
 
+int* readNumbers(){
+    // -= Variable =-
+    int* numList = new int[10]();
+
+    // -= Main =-
+    for (int i = 0; i < 10; i++){
+        cin >> numList[i];
+    }
+    
+    return numList;
+}
+
 int secondSmallestSum(int* numList,int length){
     // -= Variable =-
     int size = length*(length + 1)/2;
