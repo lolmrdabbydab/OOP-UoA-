@@ -3,7 +3,7 @@
 using namespace std;
 
 PersonList shallowCopyPersonList(PersonList originalPersonList){
-    PersonList personList = originalPersonList;
+    PersonList personList = {originalPersonList.people, originalPersonList.numPeople};
     
     return personList;
 }
