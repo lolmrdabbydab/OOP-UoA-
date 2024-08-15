@@ -14,8 +14,8 @@ int main(){
     originalPersonList = createPersonList(n);
     personList = deepCopyPersonList(originalPersonList);
 
-    // cout << "originalPersonList.person: " << originalPersonList.person << endl;
-    // cout << "personList.person: " << personList[i].people << endl;
+    // cout << "originalPersonList.person: " << originalPersonList.people << endl;
+    // cout << "personList.person: " << personList.people << endl;
 
     // cout << "numPeople: " << personList.numPeople << endl;
 
