@@ -12,9 +12,9 @@ int main(){
     // -= Main =-
     personList = createPersonArray(n);
 
-    for (int i = 0; i < n; i++){
-        cout << "Person No." << i + 1 << ": name = " << personList[i].name << " | age = " << personList[i].age << endl;
-    }
+    // for (int i = 0; i < n; i++){
+    //     cout << "Person No." << i + 1 << ": name = " << personList[i].name << " | age = " << personList[i].age << endl;
+    // }
 
     delete[] personList;
     
