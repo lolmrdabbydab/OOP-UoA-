@@ -1,3 +1,9 @@
+#ifndef GUARD
+#define GUARD
+
+#include <iostream>
+#include <string>
+
 using namespace std;
 struct Person {
     string name;
@@ -8,3 +14,5 @@ struct PersonList {
     Person* people;
     int numPeople;
 };
+
+#endif
