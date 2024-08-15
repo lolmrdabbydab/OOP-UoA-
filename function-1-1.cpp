@@ -1,10 +1,15 @@
 #include <iostream>
+#include "Person.h"
 using namespace std;
 
-{
-    // -= Variable =-
+Person* createPersonArray(int n){
 
-    // -= Main =-
+    Person* personList = new Person[n];
     
-    return;
+    for (int i = 0; i < n; i++){
+        personList[i].name = "John Doe";
+        personList[i].age = 0;
+    }
+
+    return personList;
 }
