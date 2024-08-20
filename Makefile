@@ -1,4 +1,12 @@
 run: main.cpp workshop.h
-	clang++ main.cpp -o a
+	clang++ -std=c++17 main.cpp -o a
 	@./a
 	@rm a
+
+
+m = "Update"
+
+push:
+	git add .
+	git commit -m "$(m)"
+	git push
