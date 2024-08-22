@@ -13,7 +13,7 @@ class Musician {
     public:
         Musician();
         Musician(string instrument, int experience);
-        std::string get_instrument();
+        string get_instrument();
         int get_experience();
 };
 
