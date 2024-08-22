@@ -14,4 +14,4 @@ string StockItem::get_description() { return description; } // returns the item 
 
 int StockItem::get_item_code() { return code; }
 
-StockItem::~StockItem() { cout << "StockItem Lost" << endl; }
+StockItem::~StockItem() { /* cout << "StockItem Lost" << endl; */ }

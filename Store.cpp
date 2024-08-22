@@ -54,5 +54,5 @@ bool Store::add_Stock(StockItem new_stock)
 Store::~Store()
 {
     delete[] stockList;
-    cout << "Removed stockList" << endl;
+    // cout << "Removed stockList" << endl;
 }
