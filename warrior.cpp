@@ -11,7 +11,7 @@ Warrior::Warrior(string name, int health, int damage, string weapon)
     Player(name, health, damage);
     this->weapon = weapon;
 }
-Warrior::Warrior() : Warrior("", 0, 0 "") {}
+Warrior::Warrior() : Warrior("", 0, 0,"") {}
 
 // Getters
 string Warrior::getWeapon() { return weapon; }

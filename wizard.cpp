@@ -11,7 +11,7 @@ Wizard::Wizard(string name, int health, int damage, int mana)
     Player(name, health, damage);
     this->mana = mana;
 };
-Wizard::Wizard() : Wizard("", 0, 0 "") {};
+Wizard::Wizard() : Wizard("", 0, 0, 0) {};
 
 // Getters
 int Wizard::getMana() { return mana; }
