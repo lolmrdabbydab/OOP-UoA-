@@ -5,5 +5,7 @@
 
 using namespace std;
 
-Vehicle::Vehicle() : {}
-Vehicle::Vehicle() : {}
+Vehicle::Vehicle(int ID) : ID(ID) {}
+Vehicle::Vehicle() : Vehicle(0) {}
+
+int Vehicle::get_ID() { return ID; }
