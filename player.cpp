@@ -5,12 +5,12 @@
 
 using namespace std;
 
-Player::Player(string name, int health, int damage) : name(name), health(health), damage(damage) {};
-Player::Player() : Player("", 0, 0) {};
+Player::Player(string name, int health, int damage) : name(name), health(health), damage(damage) {}
+Player::Player() : Player("", 0, 0) {}
 
-string Player::getName() : { return name; }
-int Player::getHealth() : { return health; }
-int Player::getDamage() : { return damage; }
+string Player::getName() { return name; }
+int Player::getHealth() { return health; }
+int Player::getDamage() { return damage; }
 
 void Player::setName(string name) { this->name = name; }
 void Player::setHealth(int health) { this->health = health; }
