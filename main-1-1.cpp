@@ -20,12 +20,10 @@ int main()
     while (wizard.getHealth() > 0 && warrior.getHealth() > 0)
     {
         wizard.castSpell(&warrior);
-        cout << "castSpell()\n";
         
         if (warrior.getHealth() > 0)
         {
             warrior.swingWeapon(&wizard);
-            cout << "swingWeapon()\n";
         }
     }
 

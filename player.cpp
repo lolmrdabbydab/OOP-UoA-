@@ -16,7 +16,7 @@ void Player::setName(string name) { this->name = name; }
 void Player::setHealth(int health) { this->health = health; }
 void Player::setDamage(int damage) { this->damage = damage; }
 
-void Player::attack(Player* opponent, int damage)
+void Player::attack(Player *opponent, int damage)
 {
     opponent->health -= damage;
 }
