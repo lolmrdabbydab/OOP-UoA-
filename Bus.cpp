@@ -1,0 +1,17 @@
+#include <iostream>
+#include <string>
+#include <ctime>
+
+#include "Vehicle.h"
+#include "Bus.h"
+
+using namespace std;
+
+Bus::Bus(int ID) : Vehicle(ID) {}
+
+Bus::Bus() : Bus(0) {}
+
+int Bus::getParkingDuration()
+{
+    return static_cast<long int> (time(0) - timeOfEntry);
+}

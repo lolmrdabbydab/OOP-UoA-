@@ -3,13 +3,14 @@
 
 #include <iostream>
 #include <string>
+#include <ctime>
 
 using namespace std;
 
 class Vehicle
 {
 protected:
-    time_t timeOfEntry = 0;
+    time_t timeOfEntry = time(0);
     int ID;
 
 public:
@@ -17,6 +18,8 @@ public:
     Vehicle();
 
     int get_ID();
+
+    virtual int getParkingDuration();
 };
 
 #endif
