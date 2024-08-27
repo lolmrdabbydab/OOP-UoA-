@@ -18,6 +18,6 @@ void Wizard::setMana(int mana) { this->mana = mana; }
 // Methods
 void Wizard::castSpell(Player *opponent)
 {
-    opponent->setHealth(opponent->getHealth() - mana);
-    cout << getName() << " casts a spell on " << opponent->getName() << " for " << getDamage() << " damage.\n";
+    attack(opponent, mana);
+    cout << name << " casts a spell on " << opponent->getName() << " for " << mana << " damage.\n";
 }

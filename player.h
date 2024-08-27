@@ -8,7 +8,7 @@ using namespace std;
 
 class Player
 {
-private:
+protected:
     string name;
     int health;
     int damage;

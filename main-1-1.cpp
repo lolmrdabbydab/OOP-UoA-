@@ -20,10 +20,12 @@ int main()
     while (wizard.getHealth() > 0 && warrior.getHealth() > 0)
     {
         wizard.castSpell(&warrior);
+        warrior.takeDamage(wizard.getMana());
         
         if (warrior.getHealth() > 0)
         {
             warrior.swingWeapon(&wizard);
+            wizard.takeDamage(warrior.getDamage());
         }
     }
 

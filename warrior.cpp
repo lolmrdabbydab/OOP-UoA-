@@ -18,6 +18,6 @@ void Warrior::setWeapon(string weapon) { this->weapon = weapon; }
 // Methods
 void Warrior::swingWeapon(Player *opponent)
 {
-    opponent->setHealth(opponent->getHealth() - getDamage());
-    cout << getName() << " swings their " << weapon << " at " << opponent->getName() << "!\n";
+    attack(opponent, damage);
+    cout << name << " swings their " << weapon << " at " << opponent->getName() << "!\n";
 }

@@ -23,6 +23,6 @@ void Player::attack(Player *opponent, int damage)
 
 void Player::takeDamage(int damage)
 {
-    health -= damage;
+    // health -= damage;
     cout << name << " takes " << damage << " damage. Remaining health: " << health << "\n";
 }
