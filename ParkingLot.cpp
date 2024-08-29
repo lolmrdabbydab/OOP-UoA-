@@ -37,7 +37,7 @@ void ParkingLot::unparkVehicle(int ID)
         {
             delete vehicles[i];
             curCapacity--;
-            cout << "Deleted Vehicle ID: " << ID << endl;
+            // cout << "Deleted Vehicle ID: " << ID << endl;
 
             return;
         }
