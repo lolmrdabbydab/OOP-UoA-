@@ -51,7 +51,7 @@ int main()
 
     for (int i = 0; i < numVehicle; i++)
     {
-        cout << "Vehicle ID (" << vList[i]->get_ID() << "): " << vList[i]->getParkingDuration() << " seconds" << endl;
+        cout << "Vehicle ID (" << vList[i]->get_ID() << "): " << vList[i]->getParkingDuration() << " seconds." << endl;
     }
 
     // Free allocated memory
