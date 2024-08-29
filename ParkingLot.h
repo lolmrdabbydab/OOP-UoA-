@@ -18,6 +18,7 @@ class ParkingLot
         int maxCapacity;
         int curCapacity;
         Vehicle** vehicles;
+        
     public:
         ParkingLot(int maxCapacity);
         ParkingLot();
@@ -26,7 +27,7 @@ class ParkingLot
         
         void parkVehicle(Vehicle* vehicle);
         void unparkVehicle(int ID);
-
+        int countOverstayingVehicles(int maxParkingDuration);
 };
 
 #endif

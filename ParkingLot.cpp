@@ -35,15 +35,36 @@ void ParkingLot::unparkVehicle(int ID)
     {
         if (vehicles[i]->get_ID() == ID)
         {
-            delete vehicles[i];
+            if (i < maxCapacity - 1)
+            {
+                Vehicle *temp = vehicles[i];
+                vehicles[i] = vehicles[maxCapacity - 1];
+                vehicles[maxCapacity - 1] = temp;
+            }
+            delete vehicles[maxCapacity - 1];
             curCapacity--;
             // cout << "Deleted Vehicle ID: " << ID << endl;
 
             return;
         }
     }
-    
+
     cout << "Vehicle not in the lot" << endl;
 
     return;
+}
+
+int ParkingLot::countOverstayingVehicles(int maxParkingDuration)
+{
+    int numOverstayingVehicles;
+
+    for (int i = 0; i < curCapacity; i++)
+    {
+        if (vehicles[i]->getParkingDuration() > maxParkingDuration)
+        {
+            numOverstayingVehicles++;
+        }
+    }
+
+    return numOverstayingVehicles;
 }

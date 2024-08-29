@@ -10,7 +10,7 @@
 
 using namespace std;
 
-int main(void)
+int main()
 {
     ParkingLot parkingLot(10);
     int vehicleID;
@@ -47,6 +47,13 @@ int main(void)
     // cout << "Unpark Vehicle with ID: ";
     cin >> vehicleID;
     parkingLot.unparkVehicle(vehicleID);
+
+    // cout << "Parking Lot Capacity After Delete: " << parkingLot.getCount() << endl;
+    
+    // Vehicle vTest;
+    // parkingLot.parkVehicle(&vTest);
+
+    // cout << "Parking Lot Capacity (10 Cars): " << parkingLot.getCount() << endl;
 
     return 0;
 }
