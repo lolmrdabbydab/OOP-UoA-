@@ -13,7 +13,7 @@ using namespace std;
 ParkingLot::ParkingLot(int maxCapacity) : maxCapacity(maxCapacity), curCapacity(0), vehicles(new Vehicle *[maxCapacity]) {}
 ParkingLot::ParkingLot() : ParkingLot(0) {}
 
-int ParkingLot::get_curCapacity() { return curCapacity; }
+int ParkingLot::getCount() { return curCapacity; }
 
 void ParkingLot::parkVehicle(Vehicle *vehicle)
 {

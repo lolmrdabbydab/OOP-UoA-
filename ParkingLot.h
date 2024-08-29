@@ -22,7 +22,7 @@ class ParkingLot
         ParkingLot(int maxCapacity);
         ParkingLot();
 
-        int get_curCapacity();
+        int getCount();
         
         void parkVehicle(Vehicle* vehicle);
         void unparkVehicle(int ID);
