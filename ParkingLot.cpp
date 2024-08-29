@@ -22,10 +22,10 @@ void ParkingLot::parkVehicle(Vehicle *vehicle)
         cout << "The lot is full" << endl;
         return;
     }
-    
+
     vehicles[curCapacity] = vehicle;
     curCapacity++;
-    
+
     return;
 }
 
@@ -36,12 +36,14 @@ void ParkingLot::unparkVehicle(int ID)
         if (vehicles[i]->get_ID() == ID)
         {
             delete vehicles[i];
+            curCapacity--;
             cout << "Deleted Vehicle ID: " << ID << endl;
+
             return;
         }
-
-        cout << "Vehicle not in the lot" << endl;
-
-        return;
     }
+    
+    cout << "Vehicle not in the lot" << endl;
+
+    return;
 }

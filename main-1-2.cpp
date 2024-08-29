@@ -42,6 +42,8 @@ int main(void)
         }
     }
 
+    cout << "Parking Lot Capacity After Adding 10 Cars: " << parkingLot.get_curCapacity() << endl;
+
     cout << "Unpark Vehicle with ID: ";
     cin >> vehicleID;
     parkingLot.unparkVehicle(vehicleID);
