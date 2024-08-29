@@ -13,6 +13,6 @@ Motorbike::Motorbike() : Motorbike(0) {}
 
 int Motorbike::getParkingDuration()
 {
-    int duration = (1 - 0.15) * (time(0) - timeOfEntry);
+    int duration = (1 - 0.15) * (time(nullptr) - timeOfEntry);
     return duration;
 }

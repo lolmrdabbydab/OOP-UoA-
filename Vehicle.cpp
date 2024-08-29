@@ -13,6 +13,6 @@ int Vehicle::get_ID() { return ID; }
 
 int Vehicle::getParkingDuration()
 {
-    int duration = time(0) - timeOfEntry;
+    int duration = time(nullptr) - timeOfEntry;
     return duration;
 }

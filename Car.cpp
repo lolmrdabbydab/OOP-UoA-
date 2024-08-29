@@ -13,6 +13,6 @@ Car::Car() : Car(0) {}
 
 int Car::getParkingDuration()
 {
-    int duration = (1 - 0.25) * (time(0) - timeOfEntry);
+    int duration = (1 - 0.25) * (time(nullptr) - timeOfEntry);
     return duration;
 }

@@ -10,7 +10,7 @@ using namespace std;
 class Vehicle
 {
 protected:
-    time_t timeOfEntry = time(NULL);
+    time_t timeOfEntry = time(nullptr);
     int ID;
 
 public:
