@@ -13,5 +13,5 @@ Bus::Bus() : Bus(0) {}
 
 int Bus::getParkingDuration()
 {
-    return static_cast<long int> (time(0) - timeOfEntry);
+    return static_cast<int>((1 - 0.1) * (time(0) - timeOfEntry));
 }

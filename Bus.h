@@ -14,7 +14,8 @@ class Bus : public Vehicle
 public:
     Bus(int ID);
     Bus();
-    int getParkingDuration();
+    
+    int getParkingDuration() override;
 };
 
 #endif
