@@ -56,7 +56,7 @@ void ParkingLot::unparkVehicle(int ID)
 
 int ParkingLot::countOverstayingVehicles(int maxParkingDuration)
 {
-    int numOverstayingVehicles;
+    int numOverstayingVehicles = 0;
 
     for (int i = 0; i < curCapacity; i++)
     {
