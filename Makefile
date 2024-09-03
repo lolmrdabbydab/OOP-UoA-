@@ -14,8 +14,9 @@ create-%:
 	@touch main-$*.cpp function-$*.cpp
 
 # Rule to compile and run
-run-%: main-%.cpp function-%.cpp
-	clang++ -std=c++17 main-$*.cpp function-$*.cpp -o a
+run-%: main-%.cpp
+	@clear
+	clang++ --std=c++17 main-$*.cpp Appliance.cpp -o a
 	@./a
 	@rm a
 
