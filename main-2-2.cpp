@@ -8,18 +8,18 @@ using namespace std;
 
 int main()
 {
-    TV smartTV;
-    cout << smartTV.get_isOn() << endl;
-    cout << smartTV.get_powerRating() << endl;
-    cout << smartTV.getScreenSize() << endl;
-    cout << smartTV.getPowerConsumption() << endl;
+    // TV smartTV;
+    // cout << smartTV.get_isOn() << endl;
+    // cout << smartTV.get_powerRating() << endl;
+    // cout << smartTV.getScreenSize() << endl;
+    // cout << smartTV.getPowerConsumption() << endl;
 
-    smartTV.set_powerRating(50);
-    smartTV.setScreenSize(500);
+    // smartTV.set_powerRating(50);
+    // smartTV.setScreenSize(500);
 
-    cout << smartTV.get_powerRating() << endl;
-    cout << smartTV.getScreenSize() << endl;
-    cout << smartTV.getPowerConsumption() << endl;
+    // cout << smartTV.get_powerRating() << endl;
+    // cout << smartTV.getScreenSize() << endl;
+    // cout << smartTV.getPowerConsumption() << endl;
 
     return 0;
 }

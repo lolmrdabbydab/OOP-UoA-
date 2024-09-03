@@ -26,7 +26,6 @@ public:
 
     // Methods
     double getPowerConsumption() override;
-    
 };
 
 #endif
