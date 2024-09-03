@@ -18,8 +18,8 @@ public:
     Appliance();
 
     // Getters
-    int get_powerRating();
-    bool get_isOn();
+    int get_powerRating() const;
+    bool get_isOn() const;
 
     // Setters
     void set_powerRating(int powerRating);

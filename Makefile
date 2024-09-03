@@ -16,7 +16,7 @@ create-%:
 # Rule to compile and run
 run-%: main-%.cpp
 	@clear
-	clang++ --std=c++17 main-$*.cpp Appliance.cpp Fridge.cpp -o a
+	clang++ --std=c++17 main-$*.cpp Appliance.cpp Fridge.cpp TV.cpp -o a
 	@./a
 	@rm a
 
