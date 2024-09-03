@@ -54,5 +54,5 @@ House::~House()
     }
     delete appliances;
 
-    cout << "Appliances Deleted" << endl;
+    // cout << "Appliances Deleted" << endl;
 }
