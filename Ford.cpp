@@ -1,0 +1,36 @@
+#include <iostream>
+#include <string>
+
+#include "Car.h"
+#include "Ford.h"
+
+using namespace std;
+
+// Constructors
+Ford::Ford(int badgeNumber, int price) : badgeNumber(badgeNumber), Car(price), litresOfFuel(60.0) {}
+Ford::Ford() : Ford(0, 0) {}
+
+// Getters
+int Ford::get_badgeNumber() { return badgeNumber; }
+float Ford::get_litresOfFuel() { return litresOfFuel; }
+
+// Setters
+void Ford::set_badgeNumber(int badgeNumber) { this->badgeNumber = badgeNumber; }
+void Ford::set_litresOfFuel(float litresOfFuel) { this->litresOfFuel = litresOfFuel; }
+
+// Methods
+void Ford::refuel(int litres)
+{
+    if (litresOfFuel + litres <= 60.0)
+    {
+        litresOfFuel += litres;
+    }
+}
+void Ford::drive(int kms)
+{
+    if (!(litresOfFuel - (kms / 5) < 0))
+    {
+        emissions += 234 * kms;
+        litresOfFuel -= kms / 5;
+    }
+}

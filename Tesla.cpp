@@ -45,7 +45,7 @@ void Tesla::drive(int kms)
 {
     if (!(batteryPercentage - (kms / 5) < 0))
     {
-        set_emissions(74 * kms);
+        emissions += 74 * kms;
         batteryPercentage -= kms / 5;
     }
 }
