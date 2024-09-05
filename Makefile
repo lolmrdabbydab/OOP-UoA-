@@ -15,7 +15,7 @@ create-%:
 
 # Rule to compile and run
 run-%: main-%.cpp
-	clang++ -std=c++17 main-$*.cpp Car.cpp Tesla.cpp Ford.cpp Fleet.cpp -o a
+	clang++ -std=c++17 main-$*.cpp -o a
 	@./a
 	@rm a
 
