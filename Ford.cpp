@@ -31,6 +31,6 @@ void Ford::drive(int kms)
     if (!(litresOfFuel - (kms / 5) < 0))
     {
         emissions += 234 * kms;
-        litresOfFuel -= kms / 5;
+        litresOfFuel -= ((kms - (kms % 5)) / 5);
     }
 }
