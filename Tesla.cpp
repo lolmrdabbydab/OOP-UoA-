@@ -1,6 +1,5 @@
 #include <iostream>
 #include <string>
-#include <ctime>
 
 #include "Tesla.h"
 #include "Car.h"
