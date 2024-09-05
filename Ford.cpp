@@ -25,6 +25,10 @@ void Ford::refuel(int litres)
     {
         litresOfFuel += litres;
     }
+    else
+    {
+        litresOfFuel = 60.0;
+    }
 }
 void Ford::drive(int kms)
 {

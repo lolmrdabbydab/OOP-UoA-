@@ -35,9 +35,13 @@ void Tesla::set_batteryPercentage(float batteryPercentage)
 // Methods
 void Tesla::chargeBattery(int mins)
 {
-    if (batteryPercentage + 0.5 <= 100.0)
+    if (batteryPercentage + (mins * 0.5) <= 100.0)
     {
         batteryPercentage += mins * 0.5;
+    }
+    else
+    {
+        batteryPercentage = 100.0;
     }
 }
 void Tesla::drive(int kms)
