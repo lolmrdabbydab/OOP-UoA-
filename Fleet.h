@@ -10,16 +10,16 @@
 
 using namespace std;
 
-class Fleet : public Car
+class Fleet
 {
 private:
-    Car** fleet;
+    Car **fleet;
 
 public:
     Fleet();
 
     // Getters
-    Car** get_fleet();
+    Car **get_fleet();
 };
 
 #endif
