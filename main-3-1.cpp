@@ -10,12 +10,12 @@ using namespace std;
 
 int main()
 {
-    Fleet garage;
-    Car** carList = garage.get_fleet();
-    for (int i = 0; i < 5; i++)
-    {
-        cout << "carList[" << i << "]: " << carList[i]->get_price() << endl;
-    }
+    // Fleet garage;
+    // Car** carList = garage.get_fleet();
+    // for (int i = 0; i < 5; i++)
+    // {
+    //     cout << "carList[" << i << "]: " << carList[i]->get_price() << endl;
+    // }
 
     return 0;
 }
