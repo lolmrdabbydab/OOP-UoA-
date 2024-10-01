@@ -4,7 +4,6 @@
 #include <iostream>
 #include <string>
 
-#include "Car.h"
 #include "Tesla.h"
 #include "Ford.h"
 
