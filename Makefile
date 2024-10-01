@@ -1,25 +1,35 @@
-.PHONY: create-%, run-%
+# Makefile
 
-# Variable
-m = "Update"
+# Compiler
 
-help:
-	@echo "To create (main-x-x.cpp) and (function-x-x.cpp) type: 'make create-x-x'"
-	@echo "To run (main-x-x.cpp) and (function-x-x.cpp) type: 'make run-x-x'"
-	@echo "To push all changes with commit message "Update" type: 'make push'"
-	@echo "To push all changes with personal commit message type: 'make push m="Your commit message"'"
+CXX = g++
 
-# Rule to create files
-create-%:
-	@touch main-$*.cpp function-$*.cpp
+# Compiler flags
 
-# Rule to compile and run
-run-%: main-%.cpp
-	clang++ -std=c++17 main-$*.cpp Car.cpp Tesla.cpp Ford.cpp Fleet.cpp -o a
-	@./a
-	@rm a
+CXXFLAGS = -std=c++11 -Wall -Wextra
 
-push:
-	git add .
-	git commit -m "$(m)"
-	git push
+# Executable name
+
+TARGET = test_runner
+
+# Source files
+
+SRCS = main.cpp Invoice.cpp
+
+# Build and run tests
+
+.PHONY: all
+
+all:
+
+    $(CXX) $(CXXFLAGS) -o $(TARGET) $(SRCS)
+
+    ./$(TARGET)
+
+# Clean rule
+
+.PHONY: clean
+
+clean:
+
+    rm -f $(TARGET)
