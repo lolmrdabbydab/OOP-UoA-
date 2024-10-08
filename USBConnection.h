@@ -2,7 +2,6 @@
 #define USBCONNECTION_H
 
 #include <iostream>
-#include <string>
 #include <stack>
 
 using namespace std;
@@ -11,36 +10,31 @@ class USBConnection
 {
 private:
     int ID;
-    static stack<int> IDList;
-    USBConnection()
-    {
-        if (IDList.top() != 0)
-        {
-            ID = IDList.top();
-            IDList.pop();
-        }
-        else
-        {
-            return nullptr;
-        }
-    }
+    static std::stack<int> ids;
+
+    // Constructor
+    USBConnection(int id) : ID(id) {}
 
 public:
-    // Constructor
-    static USBConnection Constructor()
-    {
-        USBConnection();
-    };
+    // Getter
+    int get_id() const { return ID; }
 
-    int get_ID() { return ID}
+    // Methods
+    static USBConnection* CreateUsbConnection()
+    {
+        if (ids.empty()) { return nullptr; }
+        else
+        {
+            int id = ids.top();
+            ids.pop();
+            return new USBConnection(id);
+        }
+    }
 
     // Destructor
-    ~USBConnection()
-    {
-        IDList.pop(ID);
-    }
+    ~USBConnection() { ids.push(ID); }
 };
 
-stack<int> USBConnection::IDList({3, 2, 1});
+std::stack<int> USBConnection::ids({3, 2, 1});
 
 #endif
