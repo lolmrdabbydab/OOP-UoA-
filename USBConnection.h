@@ -32,8 +32,7 @@ public:
         USBConnection();
     };
 
-    // Getters
-    int get_ID() { return ID; }
+    int get_ID() { return ID}
 
     // Destructor
     ~USBConnection()
