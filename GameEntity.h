@@ -1,6 +1,13 @@
+#ifndef GAMEENTITY_H
+#define GAMEENTITY_H
+
 #include <iostream>
-#include <tuple>
 #include <string>
+#include <tuple>
+
+#include "Utils.h"
+#include "GameEntity.h"
+// #include "Effect.h"
 
 using namespace std;
 
@@ -20,6 +27,16 @@ private:
 
 public:
     // Constructors
-    GameEntity(int x, int y, char type) : position(make_tuple(x, y)), type(type) {}
-    GameEntity() {}
+    GameEntity(int x, int y, char type) : position(make_tuple(x, y)), type(static_cast<GameEntityType>(type - '0')) {}
+    GameEntity() : GameEntity(0, 0, 2) {}
+
+    // Getters
+    tuple<int, int> getPos() { return position; }
+    GameEntityType getType() { return type; }
+
+    // Destructors
+    ~GameEntity() { cout << "GameEntity removed. " << endl; }
+
 };
+
+#endif
