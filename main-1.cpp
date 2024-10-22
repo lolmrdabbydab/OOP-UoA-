@@ -6,7 +6,7 @@
 
 #include "Utils.h"
 #include "GameEntity.h"
-// #include "Effect.h"
+#include "Effect.h"
 
 using namespace std;
 

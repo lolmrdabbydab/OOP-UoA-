@@ -27,12 +27,16 @@ private:
 
 public:
     // Constructors
-    GameEntity(int x, int y, char type) : position(make_tuple(x, y)), type(static_cast<GameEntityType>(type - '0')) {}
+    GameEntity(int x, int y, char type) : position(make_tuple(x, y)), type(static_cast<GameEntityType>(type)) {}
     GameEntity() : GameEntity(0, 0, 2) {}
 
     // Getters
     tuple<int, int> getPos() { return position; }
     GameEntityType getType() { return type; }
+
+    // Setters
+    void setPos(tuple<int, int> position) { this->position = position; }
+    void setType(char type) { this->type = static_cast<GameEntityType>(type); }
 
     // Destructors
     ~GameEntity() { cout << "GameEntity removed. " << endl; }
