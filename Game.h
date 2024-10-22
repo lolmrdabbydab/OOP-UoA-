@@ -101,7 +101,7 @@ public:
                             if (Utils::calculateDistance(shipItr->getPos(), mineItr->getPos()) <= mineDistanceThreshold)
                             {
                                 Explosion explodedShip = mineItr->explode();
-                                explodedShip.apply(*shipItr);
+                                explodedShip.apply(*shipItr); 
                             }
                         }
                     }
