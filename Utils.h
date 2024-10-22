@@ -2,14 +2,9 @@
 #define UTILS_H
 
 #include <iostream>
-#include <string>
 #include <tuple>
 #include <random>
 #include <time.h>
-
-#include "Utils.h"
-#include "GameEntity.h"
-// #include "Effect.h"
 
 using namespace std;
 
@@ -19,8 +14,8 @@ public:
     static tuple<int, int> generateRandomPos(int gridWidth, int gridHeight)
     {
         srand(time(NULL));
-        int x = (rand() * gridWidth) / RAND_MAX;
-        int y = (rand() * gridHeight) / RAND_MAX;
+        int x = rand() % (gridWidth + 1);
+        int y = rand() % (gridHeight + 1);
         return make_tuple(x, y);
     }
     static double calculateDistance(tuple<int, int> pos1, tuple<int, int> pos2)

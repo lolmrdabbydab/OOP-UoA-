@@ -17,7 +17,7 @@ using namespace std;
 int main()
 {
     Game game;
-    game.initGame(1, 1, 5, 5);
-    game.gameLoop(1, 3);
+    game.initGame(5, 5, 10, 10);
+    game.gameLoop(1, 5);
     return 0;
 }

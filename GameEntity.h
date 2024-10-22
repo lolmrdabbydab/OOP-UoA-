@@ -2,12 +2,7 @@
 #define GAMEENTITY_H
 
 #include <iostream>
-#include <string>
 #include <tuple>
-
-#include "Utils.h"
-#include "GameEntity.h"
-// #include "Effect.h"
 
 using namespace std;
 
@@ -21,7 +16,7 @@ enum GameEntityType
 
 class GameEntity
 {
-private:
+protected:
     tuple<int, int> position;
     GameEntityType type;
 
@@ -29,7 +24,7 @@ public:
     // Constructors
     GameEntity(int x, int y, char type)
     {
-        position = make_tuple(x, y);
+        this->position = make_tuple(x, y);
         switch (type)
         {
         case '0':
@@ -84,8 +79,6 @@ public:
             break;
         }
     }
-
-    // 
 
     // Destructors
     ~GameEntity() {}

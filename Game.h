@@ -2,10 +2,8 @@
 #define GAME_H
 
 #include <iostream>
-#include <string>
 #include <tuple>
-#include <random>
-#include <time.h>
+#include <vector>
 
 #include "Utils.h"
 #include "GameEntity.h"
@@ -35,17 +33,13 @@ public:
     // Methods
     vector<GameEntity *> initGame(int numShips, int numMines, int gridWidth, int gridHeight)
     {
-        vector<GameEntity *> entities;
-
         // Generate Ships
         for (int i = 0; i < numShips; i++)
         {
             tuple<int, int> position = Utils::generateRandomPos(gridWidth, gridHeight);
             int x = get<0>(position);
             int y = get<1>(position);
-
-            Ship *tempShip = new Ship(x, y);
-            entities.push_back(tempShip);
+            entities.push_back(new Ship(x, y));
         }
 
         // Generate Mines
@@ -54,9 +48,7 @@ public:
             tuple<int, int> position = Utils::generateRandomPos(gridWidth, gridHeight);
             int x = get<0>(position);
             int y = get<1>(position);
-
-            Mine *tempMine = new Mine(x, y);
-            entities.push_back(tempMine);
+            entities.push_back(new Mine(x, y));
         }
 
         return entities;
@@ -64,51 +56,42 @@ public:
 
     void gameLoop(int maxIterations, double mineDistanceThreshold)
     {
-        int iteration = 0;
         int shipCount = 0;
 
-        // Count Ship
-        for (auto itr = entities.begin(); itr != entities.end(); itr++)
+        // Count the number of ship:
+        for (GameEntity *shipItr : entities)
         {
-            if ((*itr)->getType() == GameEntityType::ShipType)
+            if (shipItr->getType() == GameEntityType::ShipType)
             {
                 shipCount++;
             }
         }
 
-        if (shipCount <= 0)
+        for (int i = 0; i < maxIterations; i++)
         {
-            cout << "No Ship To Start Game!" << endl;
-            return;
-        }
-
-        while ((iteration < maxIterations) || shipCount > 0)
-        {
-            // Move all Ship
-            for (auto shipItrPtr = entities.begin(); shipItrPtr != entities.end(); shipItrPtr++)
+            for (GameEntity *shipItr : entities)
             {
-                auto shipItr = *shipItrPtr;
                 if (shipItr->getType() == GameEntityType::ShipType)
                 {
-                    shipItr->move(1, 0);
+                    Ship *ship = static_cast<Ship *>(shipItr);
+                    ship->move(1, 0);
 
-                    // Detect & Destroy Ship if Mine activates
-                    for (auto mineItrPtr = entities.begin(); mineItrPtr != entities.end(); mineItrPtr++)
+                    for (GameEntity *mineItr : entities)
                     {
-                        auto mineItr = *mineItrPtr;
                         if (mineItr->getType() == GameEntityType::MineType)
                         {
-                            if (Utils::calculateDistance(shipItr->getPos(), mineItr->getPos()) <= mineDistanceThreshold)
+                            Mine *mine = static_cast<Mine *>(mineItr);
+                            if (Utils::calculateDistance(ship->getPos(), mine->getPos()) <= mineDistanceThreshold)
                             {
-                                Explosion explodedShip = mineItr->explode();
-                                explodedShip.apply(*shipItr); 
+                                Explosion tempObj = mine->explode();
+                                tempObj.apply(*ship);
+                                shipCount--;
+                                break;
                             }
                         }
                     }
                 }
             }
-
-            iteration++;
         }
     }
 };
