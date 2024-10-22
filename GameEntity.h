@@ -86,7 +86,7 @@ public:
     }
 
     // Destructors
-    ~GameEntity() { cout << "GameEntity removed. " << endl; }
+    // ~GameEntity() { cout << "GameEntity removed. " << endl; }
 };
 
 #endif
