@@ -27,8 +27,32 @@ private:
 
 public:
     // Constructors
-    GameEntity(int x, int y, char type) : position(make_tuple(x, y)), type(static_cast<GameEntityType>(type)) {}
-    GameEntity() : GameEntity(0, 0, 2) {}
+    GameEntity(int x, int y, char type)
+    {
+        position = make_tuple(x, y);
+        switch (type)
+        {
+        case '0':
+            this->type = GameEntityType::ExplosionType;
+            break;
+
+        case '1':
+            this->type = GameEntityType::MineType;
+            break;
+
+        case '2':
+            this->type = GameEntityType::NoneType;
+            break;
+
+        case '3':
+            this->type = GameEntityType::ShipType;
+            break;
+
+        default:
+            break;
+        }
+    }
+    GameEntity() : GameEntity(0, 0, '2') {}
 
     // Getters
     tuple<int, int> getPos() { return position; }
@@ -36,11 +60,33 @@ public:
 
     // Setters
     void setPos(tuple<int, int> position) { this->position = position; }
-    void setType(char type) { this->type = static_cast<GameEntityType>(type); }
+    void setType(char type)
+    {
+        switch (type)
+        {
+        case '0':
+            this->type = GameEntityType::ExplosionType;
+            break;
+
+        case '1':
+            this->type = GameEntityType::MineType;
+            break;
+
+        case '2':
+            this->type = GameEntityType::NoneType;
+            break;
+
+        case '3':
+            this->type = GameEntityType::ShipType;
+            break;
+
+        default:
+            break;
+        }
+    }
 
     // Destructors
     ~GameEntity() { cout << "GameEntity removed. " << endl; }
-
 };
 
 #endif

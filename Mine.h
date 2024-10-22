@@ -10,10 +10,11 @@
 #include "Utils.h"
 #include "GameEntity.h"
 #include "Effect.h"
+#include "Explosion.h"
 
 using namespace std;
 
-class Mine : public GameEntity, public Effect
+class Mine : public GameEntity
 {
 public:
     // Constructors
@@ -21,10 +22,10 @@ public:
     Mine() : Mine(0, 0) {}
 
     // Methods
-    void apply(GameEntity &entity) override
+    Explosion explode()
     {
-        setPos(-1, -1);
         setType('2');
+        return Explosion();
     }
 };
 
