@@ -18,7 +18,7 @@ class Explosion : public GameEntity, public Effect
 public:
     // Constructors
     Explosion(int x, int y) : GameEntity(x, y, '0') {}
-    Explosion() : Explosion(0, 0) {}
+    Explosion() : Explosion(4, 5) {}
 
     // Methods
     void apply(GameEntity &entity) override
