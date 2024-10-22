@@ -23,8 +23,8 @@ public:
     // Methods
     void apply(GameEntity &entity) override
     {
-        setPos(make_tuple(-1, -1));
-        setType('2');
+        entity.setPos(make_tuple(-1, -1));
+        entity.setType('2');
     }
 };
 
