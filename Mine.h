@@ -22,7 +22,7 @@ public:
     Mine() : Mine(0, 0) {}
 
     // Methods
-    Explosion explode()
+    Explosion explode() // override
     {
         setType('2');
         return Explosion();

@@ -21,7 +21,7 @@ public:
     Ship() : Ship(0, 0) {}
 
     // Methods
-    void move(int dx, int dy)
+    void move(int dx, int dy) // override
     {
         tuple<int, int> position = getPos();
         int x = get<0>(position);
