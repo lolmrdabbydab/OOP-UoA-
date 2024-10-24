@@ -1,33 +1,28 @@
 #ifndef OBSTACLE_HPP
 #define OBSTACLE_HPP
 
-#include <stdio.h>      /* printf, scanf, puts, NULL */
-#include <stdlib.h>     /* srand, rand */
-#include <time.h>       /* time */
-#include <utility>      /* pair */
-
+#include <stdio.h>  /* printf, scanf, puts, NULL */
+#include <stdlib.h> /* srand, rand */
+#include <time.h>   /* time */
+#include <utility>  /* pair */
 
 using namespace std;
-
-
-
 
 class Obstacle
 {
 protected:
-
 public:
-	// Constructors
-	Obstacle();
+    // Constructors
+    Obstacle();
 
-	// Getters
+    // Getters
 
-	// Setters
+    // Setters
 
-	// Methods
+    // Methods
 
-	// Destructor
-	~Obstacle();
+    // Destructor
+    ~Obstacle();
 };
 
 #endif // OBSTACLE_HPP
