@@ -1,7 +1,7 @@
 # Variable
 m = "Update"
 
-SRCS = main.cpp#
+SRCS = main-2.cpp
 
 # Rule to create files
 create:
@@ -14,6 +14,7 @@ create:
 	echo "#include <stdlib.h>     /* srand, rand */" >> $$CLASS_NAME.hpp; \
 	echo "#include <time.h>       /* time */" >> $$CLASS_NAME.hpp; \
 	echo "#include <utility>      /* pair */" >> $$CLASS_NAME.hpp; \
+	echo "\n\nusing namespace std;\n\n" >> $$CLASS_NAME.hpp; \
 	echo "\n\nclass $$CLASS_NAME\n{\nprotected:\n\npublic:\n\t"// Constructors"\n\t$$CLASS_NAME();\n\n\t"// Getters"\n\n\t"// Setters"\n\n\t"// Methods"\n\n\t"// Destructor"\n\t~$$CLASS_NAME();\n};\n" >> $$CLASS_NAME.hpp; \
 	echo "#endif // $${CLASS_NAME_UPPER}_HPP" >> $$CLASS_NAME.hpp; \
 
