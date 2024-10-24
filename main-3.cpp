@@ -17,6 +17,12 @@ using namespace std;
 
 int main()
 {
+    vector<pair<int, int>> obstacleList = {make_pair(1, 1), make_pair(2, 2)};
+    Game game(3, 3, obstacleList);
+    game.movePlayer(1, 0);
+    game.movePlayer(1, 0);
+    game.movePlayer(0, 1);
+    game.movePlayer(0, 1);
 
     return 0;
 }
