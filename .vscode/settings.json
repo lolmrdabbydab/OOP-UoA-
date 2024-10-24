@@ -58,6 +58,14 @@
 "C_Cpp_Runner.msvcSecureNoWarnings": false,
 "files.associations": {
     "iostream": "cpp",
-    "string": "cpp"
+    "string": "cpp",
+    "tuple": "cpp",
+    "utility": "cpp",
+    "complex": "cpp",
+    "array": "cpp",
+    "memory": "cpp",
+    "istream": "cpp",
+    "locale": "cpp",
+    "variant": "cpp"
 }
 }
