@@ -1,7 +1,7 @@
 # Variable
 m = "Update"
 
-SRCS = main-2.cpp
+SRCS = main-3.cpp
 
 # Rule to create files
 create:

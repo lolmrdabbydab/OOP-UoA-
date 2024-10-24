@@ -15,11 +15,10 @@ using namespace std;
 
 class Obstacle : Interactable
 {
-protected:
+public:
     int obstacleX;
     int obstacleY;
-
-public:
+    
     // Constructors
     Obstacle(int x, int y, int width, int height) : Interactable(x, y, width, height) {}
 
