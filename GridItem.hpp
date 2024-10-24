@@ -1,8 +1,8 @@
 #ifndef GRIDITEM_HPP
 #define GRIDITEM_HPP
 
-#include <stdio.h>  /* printf, scanf, puts, NULL */
-#include <utility>  /* pair */
+#include <stdio.h> /* printf, scanf, puts, NULL */
+#include <utility> /* pair */
 
 using namespace std;
 
@@ -13,9 +13,10 @@ protected:
     int gridHeight;
     int playerX;
     int playerY;
-    static int gridItemCount;
 
 public:
+    static int gridItemCount;
+
     // Constructors
     GridItem(int x, int y, int width, int height) : playerX(x), playerY(y), gridWidth(width), gridHeight(height) { gridItemCount++; }
     GridItem() : GridItem(0, 0, 0, 0) {}
@@ -24,7 +25,7 @@ public:
     pair<int, int> getCoordinates() { return make_pair(playerX, playerY); }
     int getGridWidth() { return gridWidth; }
     int getGridHeight() { return gridHeight; }
-    int getActiveGridItemCount() { return GridItem::gridItemCount; }
+    static int getActiveGridItemCount() { return GridItem::gridItemCount; }
 
     // Setters
     void setCoordinates(int x, int y)

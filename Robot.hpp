@@ -18,7 +18,7 @@ protected:
 public:
     // Constructors
     Robot(int gridWidth, int gridHeight) : GridItem(0, 0, gridWidth, gridHeight), health(3) {}
-    Robot();
+    Robot() : GridItem(), health(0) {}
 
     // Getters
     int getHealth() { return health; }
