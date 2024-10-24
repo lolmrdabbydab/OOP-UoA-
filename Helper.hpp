@@ -3,6 +3,7 @@
 
 #include <stdio.h> /* printf, scanf, puts, NULL */
 #include <utility> /* pair */
+#include <cmath>
 
 using namespace std;
 
