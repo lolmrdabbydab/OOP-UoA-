@@ -1,7 +1,7 @@
-.PHONY: create-%
-
 # Variable
 m = "Update"
+
+SRCS = #
 
 # Rule to create files
 create:
@@ -22,7 +22,7 @@ create:
 
 # Rule to compile and run
 run:
-	clang++ -std=c++17 main-$*.cpp function-$*.cpp -o a
+	clang++ -std=c++11 $(SRCS) -o a
 	@./a
 	@rm a
 
