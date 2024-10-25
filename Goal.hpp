@@ -45,7 +45,7 @@ public:
     InteractableType getType() { return InteractableType::GOAL; }
 
     // Destructor
-    ~Goal();
+    ~Goal() {}
 };
 
 #endif // GOAL_HPP

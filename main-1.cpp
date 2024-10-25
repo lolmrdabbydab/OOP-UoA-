@@ -17,6 +17,6 @@ using namespace std;
 
 int main()
 {
-
+    GridItem a = {1, 1, 5, 5};
     return 0;
 }

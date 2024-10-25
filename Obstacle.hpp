@@ -53,7 +53,7 @@ public:
     InteractableType getType() { return InteractableType::OBSTACLE; }
 
     // Destructor
-    ~Obstacle();
+    ~Obstacle() {}
 };
 
 #endif // OBSTACLE_HPP
